@@ -7,19 +7,19 @@ import { fadeIn } from "../../variants";
 
 const Work = () => {
   return (
-    <div className="overflow-auto md:overflow-hidden min-h-screen bg-primary/30 py-36 flex items-center">
+    <div className="overflow-auto md:overflow-hidden min-h-screen bg-primary/30 py-36 md:pt-28 md:pb-24 xl:pb-12 flex items-center">
       <Circles />
 
       <div className="container mx-auto">
-        <div className="flex flex-col xl:flex-row gap-x-8">
+        <div className="flex flex-col">
           {/* text */}
-          <div className="text-center flex xl:w-[30vw] flex-col  mb-4 xl:mb-0">
+          <div className="text-center flex flex-col mb-4">
             <motion.h2
               variants={fadeIn("up", 0.1)}
               initial="hidden"
               animate="show"
               exit="hidden"
-              className="text-center h2 xl:mt-12 mb-4 xl:text-left"
+              className="text-center h2 mb-4"
             >
               Meus
               <span className="text-accent">&nbsp;projetos</span>
@@ -43,7 +43,7 @@ const Work = () => {
             initial="hidden"
             animate="show"
             exit="hidden"
-            className="w-full xl:max-w-[65%]"
+            className="w-full xl:max-w-[1080px] mx-auto"
           >
             <WorkSlider />
           </motion.div>
