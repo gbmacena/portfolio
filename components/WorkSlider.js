@@ -48,7 +48,7 @@ export const workSlider = {
         {
           title: "FinançasFáceis",
           path: "/financas-faceis.png",
-          liveUrl: "https://financas-faceis.vercel.app/",
+          liveUrl: null,
           githubUrl: "https://github.com/gbmacena/FinancasFaceis",
           tech: [
             <SiTypescript
@@ -102,25 +102,23 @@ export const workSlider = {
     {
       images: [
         {
-          title: "Agenda Bot",
-          path: "/agenda-bot.png",
+          title: "Cabe Aí",
+          path: "/cabe-ai.png",
           liveUrl: null,
-          githubUrl: "https://github.com/gbmacena/agenda-bot",
+          githubUrl: "https://github.com/gbmacena/cabe-ai",
           tech: [
             <SiTypescript key="ts-ab" title="TypeScript" />,
             <SiNestjs key="nest-ab" title="NestJS" />,
             <SiPrisma key="prisma-ab" title="Prisma" />,
             <SiNextdotjs key="next-ab" title="Next.js" />,
             <SiTailwindcss key="tw-ab" title="Tailwind CSS" />,
-            "whatsapp-web.js",
-            "Puppeteer",
             <SiJest key="jest-ab" title="Jest" />,
           ],
         },
         {
           title: "Fila Pro",
           path: "/fila-pro.png",
-          liveUrl: "https://fila-pro.vercel.app/",
+          liveUrl: null,
           githubUrl: "https://github.com/gbmacena/fila-pro",
           tech: [
             <SiTypescript key="ts-fp" title="TypeScript" />,
@@ -129,8 +127,6 @@ export const workSlider = {
             "Socket.io",
             <SiNextdotjs key="next-fp" title="Next.js" />,
             <SiTailwindcss key="tw-fp" title="Tailwind CSS" />,
-            "Zod",
-            "React Hook Form",
             <SiJest key="jest-fp" title="Jest" />,
           ],
         },
